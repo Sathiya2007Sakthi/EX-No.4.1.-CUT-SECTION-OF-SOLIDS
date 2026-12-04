@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:04/12/26
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,36 +11,45 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+Step 1
+Draw a circle of diameter 50mm at the origin
+Draw another two circles on the left side with diameter 30mm and 12mm
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+<img width="614" height="993" alt="T1" src="https://github.com/user-attachments/assets/5ded4f73-84eb-4d69-b891-1aa53190199c" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Step 2
+Draw a line and make it tangent to the two circles
+The distance between the two circles is 35mm
+Select the objects to be mirrored and mirror them
+Trim the excess part
+Extrude it to 10mm
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+<img width="444" height="1062" alt="T2" src="https://github.com/user-attachments/assets/d339ad0b-336f-4f6f-9fec-31c5e1fa6405" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+Step 3
+Select top view and draw a circle with diameter 50mm and extrude it to 28mm
+Draw another circle of diameter 20mm and extrude it -50
+Step 4
+Select top view and make a circle with diameter 30mm
+Select yz plane and draw a circle with diameter 6mm and extrude it to -50
+Step 5
+After finishing select design and drawing from design and place the front view , top view and
+side view
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+<img width="331" height="198" alt="T3" src="https://github.com/user-attachments/assets/c1728f53-1d8b-450a-aba8-053bcd0e3dca" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="642" height="1103" alt="T4" src="https://github.com/user-attachments/assets/58587725-6c5a-4095-bfe1-a7c5f7497703" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
 
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+
+<img width="780" height="603" alt="T5" src="https://github.com/user-attachments/assets/4b4f020c-f768-4fdd-9b30-e9f3d356dbce" />
+
 
 ## OUTPUT:
+
+<img width="896" height="647" alt="Screenshot 2026-12-04 204051" src="https://github.com/user-attachments/assets/6adba2b3-6500-45d1-a6bc-3e2f7f407d9b" />
 
 ## RESULT:
 
